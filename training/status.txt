@@ -1,1 +1,1 @@
-Current focus: Git fundamentals
+Current focus: Git branching and commits
