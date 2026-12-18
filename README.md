@@ -8,3 +8,10 @@ This repository is created to learn Git and GitHub.
 - Merging
 - Pull Requests
 - Merge Conflicts
+
+## Login Feature
+
+This branch is created to develop the login feature.
+
+Developer: Sneha Patil
+Status: In Progress
