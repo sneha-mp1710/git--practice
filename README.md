@@ -1,3 +1,4 @@
+
 # Git and GitHub Practice
 
 This repository is created to learn Git and GitHub.
@@ -14,11 +15,8 @@ This repository is created to learn Git and GitHub.
 This branch is created to develop the login feature.
 
 Developer: Sneha Patil
-Status: In Progress
 
-## Project Status
-
-This project is maintained by the development team.
+Status: Completed
 
 ## Project Status
 
