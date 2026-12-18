@@ -1,1 +1,1 @@
-Current focus: Git branching and commits
+Current focus: Git branching, commits, pull requests and reviews
