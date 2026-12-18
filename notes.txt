@@ -1,0 +1,4 @@
+Git is a version control system.
+GitHub is a platform for hosting Git repositories.
+A commit saves a snapshot of changes.
+A branch allows independent development.
