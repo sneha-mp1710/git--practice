@@ -15,3 +15,11 @@ This branch is created to develop the login feature.
 
 Developer: Sneha Patil
 Status: In Progress
+
+## Project Status
+
+This project is maintained by the development team.
+
+## Project Status
+
+This project is maintained by the development team.
