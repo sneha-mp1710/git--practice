@@ -1,1 +1,1 @@
-Current focus: Git fundamentals
+Current focus: GitHub pull requests and reviews
