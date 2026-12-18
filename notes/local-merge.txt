@@ -1,0 +1,1 @@
+Git branching allows developers to work on separate features and merge their changes into another branch.
